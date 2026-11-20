@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Original dataset files
+data/*.csv
+
+# Trained binary models
+*.pkl
+
+# Intermediate results
+results/

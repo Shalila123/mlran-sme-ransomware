@@ -1,0 +1,39 @@
+nohup: ignoring input
+[05:34:11] ============================================================
+[05:34:11] MLRan Ransomware Detection Pipeline (Leakage-Free)
+[05:34:11] ============================================================
+[05:34:11] Loading MLRan RFE data
+[05:34:11]   Train: (3905, 487) | Test: (975, 487) | Features: 483
+[05:34:11]   Train labels: {0: np.int64(2040), 1: np.int64(1865)}
+[05:34:11]   Test labels:  {0: np.int64(510), 1: np.int64(465)}
+[05:34:11] Running SME leakage check...
+[05:34:11]   SME features are class-independent.
+[05:34:11] Training Phase A: LR
+[05:34:19] Training Phase A: DecisionTree
+[05:34:27] Training Phase A: RandomForest
+[05:34:41] Training Phase A: ExtraTrees
+[05:34:57] Training Phase A: SVM
+[05:35:21] Training Phase A: XGBoost
+[05:35:35] Training Phase A: GradientBoost
+[05:36:31] Training Phase A: Stacking
+[05:40:55] Training Phase B: LR
+[05:41:03]   Saved compact LR model: /home/shalila/mlran_pipeline/outputs_realtime/models/B_LR_compact.json (32.74 KB)
+[05:41:03] Training Phase B: DecisionTree
+[05:41:11] Training Phase B: RandomForest
+[05:41:40] Training Phase B: ExtraTrees
+[05:42:06] Training Phase B: SVM
+[05:49:24] Training Phase B: XGBoost
+[05:49:44] Training Phase B: GradientBoost
+[05:50:36] Training Phase B: Stacking
+[05:59:54]   Saved /home/shalila/mlran_pipeline/outputs_realtime/tables/table_metrics_all.csv
+[05:59:54]   Saved /home/shalila/mlran_pipeline/outputs_realtime/tables/table_ablation.csv
+[05:59:54]   Saved /home/shalila/mlran_pipeline/outputs_realtime/tables/table_windowed_detection.csv
+[05:59:54] Generating result figures
+[05:59:56]   feature importance skipped: 'StackingClassifier' object has no attribute 'coef_'
+[05:59:56]   8 result figures written
+[05:59:56] Generating real-time figures
+[05:59:56]   4 real-time figures written
+[05:59:56]   Saved /home/shalila/mlran_pipeline/outputs_realtime/results.json
+[05:59:56] ============================================================
+[05:59:56] PIPELINE COMPLETE in 25.8 minutes.
+[05:59:56] ============================================================

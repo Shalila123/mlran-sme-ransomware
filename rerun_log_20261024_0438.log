@@ -1,0 +1,39 @@
+nohup: ignoring input
+[04:38:18] ============================================================
+[04:38:18] MLRan Ransomware Detection Pipeline (Leakage-Free)
+[04:38:18] ============================================================
+[04:38:18] Loading MLRan RFE data
+[04:38:18]   Train: (3905, 487) | Test: (975, 487) | Features: 483
+[04:38:18]   Train labels: {0: np.int64(2040), 1: np.int64(1865)}
+[04:38:18]   Test labels:  {0: np.int64(510), 1: np.int64(465)}
+[04:38:18] Running SME leakage check...
+[04:38:18]   SME features are class-independent.
+[04:38:18] Training Phase A: LR
+[04:38:27] Training Phase A: DecisionTree
+[04:38:34] Training Phase A: RandomForest
+[04:38:46] Training Phase A: ExtraTrees
+[04:38:58] Training Phase A: SVM
+[04:39:16] Training Phase A: XGBoost
+[04:39:28] Training Phase A: GradientBoost
+[04:40:11] Training Phase A: Stacking
+[04:45:30] Training Phase B: LR
+[04:45:40]   Saved compact LR model: /home/shalila/mlran_pipeline/outputs_realtime/models/B_LR_compact.json (0.03 KB)
+[04:45:40] Training Phase B: DecisionTree
+[04:45:50] Training Phase B: RandomForest
+[04:46:23] Training Phase B: ExtraTrees
+[04:46:56] Training Phase B: SVM
+[04:47:20] Training Phase B: XGBoost
+[04:47:39] Training Phase B: GradientBoost
+[04:48:39] Training Phase B: Stacking
+[04:55:06]   Saved /home/shalila/mlran_pipeline/outputs_realtime/tables/table_metrics_all.csv
+[04:55:06]   Saved /home/shalila/mlran_pipeline/outputs_realtime/tables/table_ablation.csv
+[04:55:06]   Saved /home/shalila/mlran_pipeline/outputs_realtime/tables/table_windowed_detection.csv
+[04:55:06] Generating result figures
+[04:55:08]   feature importance skipped: 'StackingClassifier' object has no attribute 'coef_'
+[04:55:08]   result figures written
+[04:55:08] Generating real-time figures
+[04:55:09]   real-time figures written
+[04:55:09]   Saved /home/shalila/mlran_pipeline/outputs_realtime/results.json
+[04:55:09] ============================================================
+[04:55:09] PIPELINE COMPLETE in 16.8 minutes.
+[04:55:09] ============================================================
