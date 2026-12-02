@@ -26,7 +26,7 @@ Provenance and checksums: data/README.md.
 
 - outputs_realtime/results.json
 - outputs_realtime/tables/table_metrics_all.csv
-- outputs_realtime/outputs_realtime/models/B_LR_compact.json  (33 KB deployment model)
-- outputs_realtime/figures/06..18, 20
+- outputs_realtime/models/B_LR_compact.json  (33 KB deployment model)
+- outputs_realtime/figures/06..18 and fig_1..fig_32
 
 Environment, seed, and exact commands: docs/REPRODUCIBILITY.md.

@@ -19,7 +19,7 @@
 | matplotlib | 3.10.9 |
 | seaborn | 0.13.2 |
 
-Latency figures in section 4.4 (LR mean 0.276 ms) were measured on this
+Latency figures in Section 4.3 (LR mean 0.276 ms) were measured on this
 machine with stage_latency(..., n=1000) using time.perf_counter(). Absolute
 values will differ on other hardware; relative ordering is stable.
 
@@ -53,7 +53,7 @@ SEED = 42 is set once in the pipeline and threaded through:
 - outputs_realtime/tables/table_metrics_all.csv
 - outputs_realtime/tables/table_ablation.csv
 - outputs_realtime/tables/table_windowed_detection.csv
-- outputs_realtime/figures/06..18, 20 - PNGs
+- outputs_realtime/figures/06..18 and fig_1..fig_32 - PNGs
 - outputs_realtime/models/B_LR_compact.json - 33 KB deployment artefact
 
 The compact model should be ~33 KB. The B_LR.pkl training artefact will be
